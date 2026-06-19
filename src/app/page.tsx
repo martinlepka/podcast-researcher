@@ -844,7 +844,7 @@ export default function PodcastResearcher() {
                   )}
                 </div>
                 <p className="text-xs text-gray-500 mt-2">
-                  Upload podcast's media kit for more accurate analysis (audience demographics, sponsorship rates, etc.)
+                  Upload podcast&apos;s media kit for more accurate analysis (audience demographics, sponsorship rates, etc.)
                 </p>
               </div>
 
@@ -1026,7 +1026,7 @@ export default function PodcastResearcher() {
                           <div>
                             <div className="font-medium text-purple-900">Enhance with Media Kit</div>
                             <div className="text-xs text-purple-600">
-                              Upload the podcast's media kit for more accurate audience data, pricing, and contacts
+                              Upload the podcast&apos;s media kit for more accurate audience data, pricing, and contacts
                             </div>
                           </div>
                         </div>
